@@ -55,6 +55,7 @@ class ProductController extends Controller
             'name' => $presence . '|string|max:100',
             'price' => $presence . '|integer|min:0|max:2147483647',
             'stock' => $presence . '|integer|min:0|max:2147483647',
+            'category' => 'sometimes|nullable|string|max:50',
         ]);
     }
 
@@ -65,6 +66,7 @@ class ProductController extends Controller
             'name' => $product->name,
             'price' => $product->price,
             'stock' => $product->stock,
+            'category' => $product->category,
         ];
     }
 }
